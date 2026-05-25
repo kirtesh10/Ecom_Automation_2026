@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AutomationE2E Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Login Tests(failed)" verbose="0">
+    <classes>
+      <class name="Login">
+        <methods>
+          <include name="basePageNavigation"/>
+          <include name="teardown"/>
+          <include name="setupLogger"/>
+        </methods>
+      </class> <!-- Login -->
+    </classes>
+  </test> <!-- Login Tests(failed) -->
+  <test thread-count="5" name="HomePge Tests(failed)" verbose="0">
+    <classes>
+      <class name="HomePage">
+        <methods>
+          <include name="basePageNavigation"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- HomePage -->
+    </classes>
+  </test> <!-- HomePge Tests(failed) -->
+  <test thread-count="5" name="CheckOutPage Tests(failed)" verbose="0">
+    <classes>
+      <class name="CheckOutPageCalculation">
+        <methods>
+          <include name="TaxVerificatione"/>
+          <include name="teardown"/>
+          <include name="AddtoCartCheck"/>
+          <include name="CheckoutCalculation"/>
+          <include name="PriceVerification"/>
+          <include name="YourCart"/>
+        </methods>
+      </class> <!-- CheckOutPageCalculation -->
+    </classes>
+  </test> <!-- CheckOutPage Tests(failed) -->
+  <test thread-count="5" name="CheckTitleHomePage Tests(failed)" verbose="0">
+    <classes>
+      <class name="CheckTitleHomePage">
+        <methods>
+          <include name="VerifyHomePageTitle"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- CheckTitleHomePage -->
+    </classes>
+  </test> <!-- CheckTitleHomePage Tests(failed) -->
+  <test thread-count="5" name="AddToCart Tests(failed)" verbose="0">
+    <classes>
+      <class name="AddToCart">
+        <methods>
+          <include name="teardown"/>
+          <include name="AddtoCartCheck"/>
+          <include name="YourCart"/>
+        </methods>
+      </class> <!-- AddToCart -->
+    </classes>
+  </test> <!-- AddToCart Tests(failed) -->
+  <test thread-count="5" name="CheckOutPageCalculation Tests(failed)" verbose="0">
+    <classes>
+      <class name="CheckOutPageCalculation">
+        <methods>
+          <include name="TaxVerificatione"/>
+          <include name="teardown"/>
+          <include name="AddtoCartCheck"/>
+          <include name="CheckoutCalculation"/>
+          <include name="PriceVerification"/>
+          <include name="YourCart"/>
+        </methods>
+      </class> <!-- CheckOutPageCalculation -->
+    </classes>
+  </test> <!-- CheckOutPageCalculation Tests(failed) -->
+</suite> <!-- Failed suite [AutomationE2E Suite] -->

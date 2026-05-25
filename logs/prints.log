@@ -1,0 +1,38 @@
+02:00:02.772 [main] INFO  Login - Logger initialized successfully.
+02:00:02.810 [main] INFO  Login - =========Test Case: Login Page Navigation Started=========
+02:00:06.082 [main] INFO  Login - Closing the browser
+02:00:06.148 [main] INFO  HomePage - =========Test Case: Home Page Navigation Started=========
+02:00:07.624 [main] INFO  CheckOutPageCalculation - =========Test Case: Add to Cart Started=========
+02:00:08.865 [main] INFO  CheckOutPageCalculation - =========Test Case: Your Cart Verification Started=========
+02:00:08.907 [main] INFO  CheckOutPageCalculation - =========Test Case: Checkout Page Calculation Started=========
+02:00:08.910 [main] INFO  CheckOutPageCalculation - =========Test Case: Price Verification Started=========
+02:00:08.917 [main] INFO  CheckOutPageCalculation - Closing the browser
+02:00:08.946 [main] INFO  BasePackage.Base - =========Test Case: Home Page Title Verification Started=========
+02:00:10.257 [main] INFO  BasePackage.Base - Closing the browser
+02:00:11.603 [main] INFO  AddToCart - Verifying items in your cart
+02:00:11.607 [main] INFO  AddToCart - Closing the browser
+02:00:11.627 [main] INFO  CheckOutPageCalculation - =========Test Case: Add to Cart Started=========
+02:00:12.959 [main] INFO  CheckOutPageCalculation - =========Test Case: Your Cart Verification Started=========
+02:00:12.964 [main] INFO  CheckOutPageCalculation - =========Test Case: Checkout Page Calculation Started=========
+02:00:12.967 [main] INFO  CheckOutPageCalculation - =========Test Case: Price Verification Started=========
+02:00:12.969 [main] INFO  CheckOutPageCalculation - Closing the browser
+02:01:45.853 [main] INFO  Login - Logger initialized successfully.
+02:01:45.879 [main] INFO  Login - =========Test Case: Login Page Navigation Started=========
+02:01:47.402 [main] INFO  Login - Closing the browser
+02:01:47.484 [main] INFO  HomePage - =========Test Case: Home Page Navigation Started=========
+02:01:48.803 [main] INFO  CheckOutPageCalculation - =========Test Case: Add to Cart Started=========
+02:01:50.154 [main] INFO  CheckOutPageCalculation - =========Test Case: Your Cart Verification Started=========
+02:01:50.197 [main] INFO  CheckOutPageCalculation - =========Test Case: Checkout Page Calculation Started=========
+02:01:50.201 [main] INFO  CheckOutPageCalculation - =========Test Case: Price Verification Started=========
+02:01:50.206 [main] INFO  CheckOutPageCalculation - =========Test Case: Tax Verification Started=========
+02:01:50.211 [main] INFO  CheckOutPageCalculation - Closing the browser
+02:01:50.253 [main] INFO  BasePackage.Base - =========Test Case: Home Page Title Verification Started=========
+02:01:51.651 [main] INFO  BasePackage.Base - Closing the browser
+02:01:52.902 [main] INFO  AddToCart - Verifying items in your cart
+02:01:52.904 [main] INFO  AddToCart - Closing the browser
+02:01:52.929 [main] INFO  CheckOutPageCalculation - =========Test Case: Add to Cart Started=========
+02:01:54.266 [main] INFO  CheckOutPageCalculation - =========Test Case: Your Cart Verification Started=========
+02:01:54.269 [main] INFO  CheckOutPageCalculation - =========Test Case: Checkout Page Calculation Started=========
+02:01:54.273 [main] INFO  CheckOutPageCalculation - =========Test Case: Price Verification Started=========
+02:01:54.279 [main] INFO  CheckOutPageCalculation - =========Test Case: Tax Verification Started=========
+02:01:54.282 [main] INFO  CheckOutPageCalculation - Closing the browser
